@@ -11,6 +11,7 @@ Currently the following Shelly devices are supported
 * Shelly RBGW2 (only Color)
 * Shelly Bulb
 * Shelly Door/Window 2
+* Shelly PlugS
 
 # Configuration
 Beside the "Shelly Door/Window 2" there is no specific configuration needed.
@@ -30,5 +31,4 @@ If you want to use the "Shelly Door/Window 2" devices then you have to adjust th
 * New devices
 ** Shelly Gas
 ** Shelly Smoke
-** Shelly Plug
 ** Shelly Button
