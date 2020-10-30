@@ -24,11 +24,12 @@ If you want to use the "Shelly Door/Window 2" devices then you have to adjust th
 * twilight_url: http://<Domoticz IP>:<Domoticz Port>/json.htm?type=command&param=switchlight&idx=<IDX of the Domoticz device>&switchcmd=On
 * close_url: http://<Domoticz IP>:<Domoticz Port>/json.htm?type=command&param=switchlight&idx=<IDX of the Domoticz device>&switchcmd=Off
 
-# Wish list
-* Existing devices:
-> Shelly Door/Window 2 - Battery functionality
-* New devices
-> Shelly Gas
-> Shelly Smoke
-> Shelly Button
+Wish list
+Existing devices:
+* Shelly Door/Window 2 - Battery functionality
+New devices:
+* Shelly Gas
+* Shelly Smoke
+* Shelly Button
+General:
 * adding multiple Shelly devices as one
