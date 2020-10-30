@@ -26,9 +26,9 @@ If you want to use the "Shelly Door/Window 2" devices then you have to adjust th
 
 # Wish list
 * Existing devices:
-*> Shelly Door/Window 2 - Battery functionality
+> Shelly Door/Window 2 - Battery functionality
 * New devices
-*> Shelly Gas
-*> Shelly Smoke
-*> Shelly Button
+> Shelly Gas
+> Shelly Smoke
+> Shelly Button
 * adding multiple Shelly devices as one
