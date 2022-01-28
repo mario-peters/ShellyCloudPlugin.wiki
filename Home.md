@@ -44,5 +44,6 @@ Existing devices:
 * Shelly Bulb RGBW
 * Shelly Sense
 * Shelly H&T
+
 General:
 * adding multiple Shelly devices as one
