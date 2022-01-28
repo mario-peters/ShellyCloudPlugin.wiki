@@ -7,12 +7,20 @@ This plugin makes it possible to use Shelly Devices in Domoticz.
 Currently the following Shelly devices are supported
 * Shelly 1
 * Shelly PM
+* Shelly 1L
 * Shelly 2.5 (relay and roller)
-* Shelly Dimmer
-* Shelly RBGW2 (Color and white)
-* Shelly Bulb
-* Shelly Door/Window 2
+* Shelly Motion
+* Shelly TRV
 * Shelly PlugS
+* Shelly Bulb
+* Shelly RGBW2 (only Color and White)
+* Shelly Dimmer 1/2
+* Shelly Smoke
+* Shelly Flood sensor
+* Shelly Door/Window 2
+* Shelly Gas sensor
+* Shelly EM
+* Shelly 3EM
 
 # Configuration
 Beside the "Shelly Door/Window 2" there is no specific configuration needed.
@@ -26,10 +34,15 @@ If you want to use the "Shelly Door/Window 2" devices then you have to adjust th
 
 Wish list
 Existing devices:
-* Shelly Door/Window 2 - Battery functionality
-New devices:
-* Shelly Gas
-* Shelly Smoke
-* Shelly Button
+* Shelly2
+* Shelly Plug
+* Shelly PlugS
+* Shelly i3
+* Shelly Button1
+* Shelly Vintage
+* Shelly Duo
+* Shelly Bulb RGBW
+* Shelly Sense
+* Shelly H&T
 General:
 * adding multiple Shelly devices as one
