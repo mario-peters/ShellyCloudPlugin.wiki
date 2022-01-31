@@ -28,10 +28,10 @@ Beside the "Shelly Door/Window 2" there is no specific configuration needed.
 If you want to use the "Shelly Door/Window 2" devices then you have to adjust the following settings in Domoticz and the Shelly Device.
 1. Add the "Shelly Door/Window 2"-device in Domoticz
 2. Make sure that the IP-address of the "Shelly Door/Window 2" is part of the "Local Networks (no username/password)"-settings
-3. Configure the following settings in the Shelly Device. Between the <...> you can fill in your specific settings.
+3. Configure the following settings in the Shelly Device. Replace the <...> with your specific settings.
 * dark_url: http://< Domoticz IP >:< Domoticz Port >/json.htm?type=command&param=switchlight&idx=< IDX of the Domoticz device >&switchcmd=On
-* twilight_url: http://<Domoticz IP>:<Domoticz Port>/json.htm?type=command&param=switchlight&idx=<IDX of the Domoticz device>&switchcmd=On
-* close_url: http://<Domoticz IP>:<Domoticz Port>/json.htm?type=command&param=switchlight&idx=<IDX of the Domoticz device>&switchcmd=Off
+* twilight_url: http://< Domoticz IP >:< Domoticz Port >/json.htm?type=command&param=switchlight&idx=< IDX of the Domoticz device >&switchcmd=On
+* close_url: http://< Domoticz IP >:< Domoticz Port >/json.htm?type=command&param=switchlight&idx=< IDX of the Domoticz device >&switchcmd=Off
 
 Wish list
 Existing devices:
